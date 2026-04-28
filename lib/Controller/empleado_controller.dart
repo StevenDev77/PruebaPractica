@@ -28,8 +28,8 @@ class EmpleadoController {
       return {'valido': false, 'mensaje': 'Por favor ingresa la edad'};
     }
     int? edad = int.tryParse(edadStr);
-    if (edad == null || edad < 18 || edad > 100) {
-      return {'valido': false, 'mensaje': 'La edad debe estar entre 18 y 100 años'};
+    if (edad == null || edad < 18 || edad > 60) {
+      return {'valido': false, 'mensaje': 'La edad debe estar entre 18 y 60 años'};
     }
     if (antiguedadStr.isEmpty) {
       return {'valido': false, 'mensaje': 'Por favor ingresa los años de antigüedad'};
